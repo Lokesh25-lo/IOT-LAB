@@ -16,7 +16,7 @@ Object Detected / No Object
 
 Wokwi Simulation Link
 
-https://wokwi.com/projects/new/esp32
+https://wokwi.com/projects/483573476347494401
 
 Click here to view Experiment 2 Output
 
