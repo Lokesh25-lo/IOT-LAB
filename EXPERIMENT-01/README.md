@@ -12,7 +12,7 @@ The onboard LED blinks continuously at one-second intervals.
 
 Wokwi Simulation Link
 
-https://wokwi.com/projects/new/esp32
+https://wokwi.com/projects/483573618675989505
 
 Click here to view Experiment 1 Output
 
